@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="F6XkzdNPhxd0bDnRZScfaQSCeMe0_pVclkc7NNvMqE0" />
+<meta name="msvalidate.01" content="66B7EFF1C05D55152E013DCE4F69D117" />
+<title>Relog AI Factory: tim AI agenata rješava 200 zadataka mjesečno za 200 dolara – TechPuls</title>
+<meta name="description" content="Sergej Poljakov, tehnički lead tvrtke Relog, izgradio je Relog AI Factory, sustav u kojem agenti Claude Code preuzimaju zadatke iz Jire i predaju ih uz testove i dokaze. Prema naslovu izvornog teksta, tim rješava oko 200 zadataka mjesečno za oko 170 eura. Ako modeli ne uspiju u tri pokušaja, zadatak preuzima čovjek.">
+<meta property="og:site_name" content="TechPuls">
+<meta property="og:title" content="Relog AI Factory: tim AI agenata rješava 200 zadataka mjesečno za 200 dolara – TechPuls">
+<meta property="og:description" content="Sergej Poljakov, tehnički lead tvrtke Relog, izgradio je Relog AI Factory, sustav u kojem agenti Claude Code preuzimaju zadatke iz Jire i predaju ih uz testove i dokaze. Prema naslovu izvornog teksta, tim rješava oko 200 zadataka mjesečno za oko 170 eura. Ako modeli ne uspiju u tri pokušaja, zadatak preuzima čovjek.">
+<meta property="og:image" content="https://zg2000fs.github.io/techpuls/assets/img/62632.jpg">
+<meta property="og:url" content="https://zg2000fs.github.io/techpuls/c/62632/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://zg2000fs.github.io/techpuls/c/62632/">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../assets/logo_mark.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#13233a">
+
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-04T09:27:30+00:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Relog AI Factory: tim AI agenata rješava 200 zadataka mjesečno za 200 dolara", "description": "Sergej Poljakov, tehnički lead tvrtke Relog, izgradio je Relog AI Factory, sustav u kojem agenti Claude Code preuzimaju zadatke iz Jire i predaju ih uz testove i dokaze. Prema naslovu izvornog teksta, tim rješava oko 200 zadataka mjesečno za oko 170 eura. Ako modeli ne uspiju u tri pokušaja, zadatak preuzima čovjek.", "datePublished": "2026-12-04T09:27:30+00:00", "dateModified": "2026-12-04T09:27:30+00:00", "mainEntityOfPage": "https://zg2000fs.github.io/techpuls/c/62632/", "inLanguage": "hr", "author": {"@type": "Organization", "name": "TechPuls", "url": "https://zg2000fs.github.io/techpuls/"}, "publisher": {"@type": "Organization", "name": "TechPuls", "logo": {"@type": "ImageObject", "url": "https://zg2000fs.github.io/techpuls/assets/apple-touch-icon.png"}}, "image": ["https://zg2000fs.github.io/techpuls/assets/img/62632.jpg"]}</script>
+
+</head>
+<body>
+<main>
+<header class="top">
+  <a href="../../" class="logo"><img src="../../assets/logo_dark.svg" alt="TechPuls" class="only-light"><img src="../../assets/logo_light.svg" alt="TechPuls" class="only-dark"></a>
+  <a class="yt cc" href="../../claude-code/">Claude Code</a> <a class="yt" href="../../en/" hreflang="en" lang="en">English</a> <a class="yt" href="https://www.youtube.com/@techpulshr" rel="noopener">▶ YouTube</a>
+</header>
+
+<article class="post" data-view-id="62632">
+  <p class="meta"><a href="../../">← Svi članci</a> · 4. prosinca 2026. · Habr vijesti</p>
+  <h1>Relog AI Factory: tim AI agenata rješava 200 zadataka mjesečno za 200 dolara</h1>
+  <figure class="hero-wrap"><img class="hero" src="../../assets/img/62632.jpg" alt="" width="1200" height="675"></figure>
+  <p class="lead">Sergej Poljakov, tehnički lead tvrtke Relog, izgradio je Relog AI Factory, sustav u kojem agenti Claude Code preuzimaju zadatke iz Jire i predaju ih uz testove i dokaze. Prema naslovu izvornog teksta, tim rješava oko 200 zadataka mjesečno za oko 170 eura. Ako modeli ne uspiju u tri pokušaja, zadatak preuzima čovjek.</p>
+  
+  <div class="body"><p>Sergej Poljakov, tehnički lead i arhitekt tvrtke Relog, opisao je kako je izgradio Relog AI Factory, sustav u kojem agenti rade kao tim programera. Zadatke preuzimaju iz Jire, svaki radi na svojoj grani i na vlastitom izoliranom stendu, a rezultat predaju uz testove i dokaze.</p>
+<p>Poljakov kaže da je počeo s Copilotom pa prešao na Cursor, no alat je prema njegovim riječima često kršio zadana pravila, pa je nakon svakog zadatka morao sam testirati rezultat. Isprobao je više modela. Sonnet je donekle poštovao pravila, ali je slabo dijelio zadatke na manje dijelove. GPT-5 je dobro dijelio zadatke, ali je slabije pisao kod. Claude Opus je rješavao zadatke najbolje, ali je najčešće kršio pravila. Na kraju je prešao na Claude Code.</p>
+<h2>Test-first i skripte umjesto uputa</h2>
+<p>Ključna odluka bila je primijeniti TDD. Agent prvo napiše test koji pada na starom kodu, zatim popravi kod i test mora postati zelen. Svaki takav test ostaje u projektu, pa se postupno gradi skup regresijskih testova. Sve što se može formalizirati Poljakov je iz uputa za model prebacio u TypeScript skripte. Model tako ne dobiva zadatak da nešto napravi prema uputi, nego mora pokrenuti gotovu skriptu.</p>
+<h2>Kako zadatak prolazi kroz Factory</h2>
+<p>Prva sesija radi pripremno istraživanje, dogovara detalje sa Sergejem Poljakovim i razbija zadatak na podzadatke. Svaki podzadatak dobiva zasebnog agenta s vlastitom Jira zadaćom i commitom u GitLabu, a više sesija može raditi paralelno. Za svaki zadatak Factory podiže potpunu kopiju TMS sustava s testnim podacima.</p>
+<p>Modeli imaju tri pokušaja po zadatku. Ako, primjerice, Haiku tri puta ne uspije, zadatak preuzima Sonnet, a ako ne uspiju ni ti modeli, zadatak ide čovjeku zajedno s izvještajem o razlogu. Kod većih promjena zadatak dobiva Sonnet, a kod zahtjevnije arhitekture Claude Opus.</p>
+<h2>Predaja na temelju dokaza</h2>
+<p>Agent mora predati popis testiranja i prezentaciju. Kod frontenda su to stvarni screenshotovi prije i poslije, a kod backenda dijagram prije i poslije. Roditeljska sesija sama ponovno pokreće testove i uspoređuje diff sa zadatkom. Stend nakon predaje ostaje aktivan još 30 minuta.</p>
+<p>Arhitektura ima četiri sloja: proizvod s 53 projekta, orkestrator agentd, TypeScript CLI alati i pravila zapisana u CLAUDE.md, koja su ugrađena kao provjere u same alate. Poljakov ističe načelo da je autonomija agenta razmjerna strogosti procesa.</p>
+</div>
+  
+  <aside class="links">
+    <h2>Poveznice</h2>
+    <ul><li><a href="https://claude.ai/referral/el1pjGmy0Q?s=android" target="_blank" rel="sponsored noopener">Isprobaj Claude: tjedan dana Pro besplatno</a> <small class="aff">(partnerska poveznica)</small></li></ul>
+  </aside>
+  
+  <a class="cc-banner" href="../../claude-code/"><strong>Tek počinješ s Claude Codeom?</strong><span>Naši vodiči za Windows, korak po korak, s kodom za kopiranje →</span></a>
+  <p class="source">Izvor: <a href="https://habr.com/ru/articles/1115824/" rel="noopener nofollow">Habr vijesti</a></p>
+  <div class="votes" data-id="62632">
+  <span class="votes-q">Je li vam se svidio članak?</span>
+  <button type="button" class="vote" data-kind="like" aria-label="Sviđa mi se">👍 <span>0</span></button>
+  <button type="button" class="vote" data-kind="dislike" aria-label="Ne sviđa mi se">👎 <span>0</span></button>
+  <span class="views" title="Broj čitanja">👁 0</span>
+</div>
+  
+  <section class="related">
+    <h2>Povezani članci</h2>
+    <ul>
+      <li><a href="../../c/5447/"><span>ETH Zürich pokazao robota ANYmal-D koji nogama rješava veliki Rubikov kocku<small>25. listopada 2026.</small></span></a></li>
+      <li><a href="../../c/51730/"><img src="../../assets/img/51730.jpg" alt="" loading="lazy" width="120" height="68"><span>Developer prodaje izvorni kod starih igara za treniranje AI-a: ponude od 1.000 do 50.000 dolara<small>29. studenoga 2026.</small></span></a></li>
+      <li><a href="../../c/44638/"><img src="../../assets/img/44638.jpg" alt="" loading="lazy" width="120" height="68"><span>Amazon je za oko 6,4 milijarde eura preuzeo Decartovu optimizacijsku tehnologiju<small>25. studenoga 2026.</small></span></a></li>
+    </ul>
+  </section>
+  
+</article>
+
+<footer>
+  <a href="../../en/" hreflang="en" lang="en">English edition</a> · <a href="../../claude-code/">Claude Code za početnike</a> · <a href="../../alati/">Alati o kojima pišemo</a> · <a href="../../privacy.html">Pravila privatnosti</a> · <a href="../../terms.html">Uvjeti korištenja</a> · © 2026 TechPuls
+</footer>
+</main>
+<script>
+// Reakcije se broje anonimno (bez kolačića i osobnih podataka). Javni brojač se može samo povećati, zato se
+// povučeni glas broji na zasebnom brojaču "-undo", a prikazuje se razlika. Tvoj glas pamti samo ovaj preglednik.
+(() => {
+  const BASE = "https://abacus.jasoncameron.dev", NS = "techpuls-zg2000fs";
+  const hit = (id, k) => fetch(`${BASE}/hit/${NS}/a${id}-${k}`).then(r => r.json()).then(d => d.value || 0);
+  const get = (id, k) => fetch(`${BASE}/get/${NS}/a${id}-${k}`).then(r => r.ok ? r.json() : { value: 0 })
+                          .then(d => d.value || 0).catch(() => null);
+  const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } },
+                  set: (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} } };
+  const live = !!document.querySelector('[data-view-id]');  // na stranici članka brojke se čitaju uživo
+
+  for (const box of document.querySelectorAll('.votes')) {
+    const id = box.dataset.id, key = 'tp-vote-' + id;
+    const num = kind => box.querySelector(`.vote[data-kind="${kind}"] span`);
+    const add = (kind, d) => { const n = num(kind); n.textContent = Math.max(0, (+n.textContent || 0) + d); };
+    const mark = () => {
+      const mine = store.get(key);
+      box.querySelectorAll('.vote').forEach(b => b.classList.toggle('on', b.dataset.kind === mine));
+      box.classList.toggle('done', !!mine);
+    };
+    mark();
+    if (live) {
+      for (const kind of ['like', 'dislike']) {
+        Promise.all([get(id, kind), get(id, kind + '-undo')]).then(([h, u]) => {
+          if (h === null || u === null) return;
+          let v = Math.max(0, h - u);
+          if (store.get(key) === kind && v === 0) v = 1;  // tvoj glas je tu, i ako brojač još kasni
+          num(kind).textContent = v;
+        });
+      }
+    } else if (store.get(key) && (+num(store.get(key)).textContent || 0) === 0) {
+      num(store.get(key)).textContent = 1;  // naslovna: brojke su s zadnje objave, tvoj glas se vidi odmah
+    }
+    box.addEventListener('click', ev => {
+      const btn = ev.target.closest('.vote');
+      if (!btn) return;
+      ev.preventDefault();
+      const kind = btn.dataset.kind, mine = store.get(key);
+      if (mine === kind) {            // isti gumb opet: povuci glas
+        store.set(key, null); add(kind, -1); hit(id, kind + '-undo').catch(() => {});
+      } else {
+        if (mine) { add(mine, -1); hit(id, mine + '-undo').catch(() => {}); }  // prebaci s drugog
+        store.set(key, kind); add(kind, 1); hit(id, kind).catch(() => {});
+      }
+      mark();
+    });
+  }
+  const view = document.querySelector('[data-view-id]');
+  if (view) {
+    const id = view.dataset.viewId, seen = 'tp-seen-' + id;
+    let first = true;
+    try { first = !sessionStorage.getItem(seen); sessionStorage.setItem(seen, '1'); } catch (e) {}
+    (first ? hit(id, 'view') : get(id, 'view')).then(v => {
+      const el = document.querySelector('.votes .views'); if (el && v > 0) el.textContent = '👁 ' + v;
+    }).catch(() => {});
+  }
+})();
+</script>
+<script>
+// Klik na partnersku poveznicu broji se anonimno na istom brojaču kao čitanja (bez kolačića i osobnih podataka):
+// samo "povećaj brojač za ovog partnera". Urednik 23.11.2026.
+document.addEventListener('click', ev => {
+  const a = ev.target.closest('a[rel~="sponsored"]');
+  if (!a) return;
+  let host = '';
+  try { host = new URL(a.href).hostname.replace(/^www\./, '').replace(/[^a-z0-9]+/g, '-'); } catch (e) { return; }
+  try { fetch('https://abacus.jasoncameron.dev/hit/techpuls-zg2000fs/aff-' + host, { keepalive: true, mode: 'no-cors' }); } catch (e) {}
+});
+</script>
+</body>
+</html>
