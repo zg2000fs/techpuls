@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="F6XkzdNPhxd0bDnRZScfaQSCeMe0_pVclkc7NNvMqE0" />
+<meta name="msvalidate.01" content="66B7EFF1C05D55152E013DCE4F69D117" />
+<title>Xiaomi Mi Smart Speaker je dobio Gemini Live uz tri žice i root pristup – TechPuls</title>
+<meta name="description" content="Inženjer Pavel Danilin je na stari Xiaomi Mi Smart Speaker s Marusjom instalirao Gemini Live koristeći root pristup i vlastiti software. Za root i SSH bilo je dovoljno zalemiti tri žice na test-točke, a povratna sprega zvuka riješena je slanjem zvuka na server gdje ga obrađuje WebRTC AEC3. Osam razgovora u 16-minutnom snimku koštalo je oko 10 rubalja, odnosno oko 0,11 eura prema procjeni, a kod je objavljen pod MIT licencom.">
+<meta property="og:site_name" content="TechPuls">
+<meta property="og:title" content="Xiaomi Mi Smart Speaker je dobio Gemini Live uz tri žice i root pristup – TechPuls">
+<meta property="og:description" content="Inženjer Pavel Danilin je na stari Xiaomi Mi Smart Speaker s Marusjom instalirao Gemini Live koristeći root pristup i vlastiti software. Za root i SSH bilo je dovoljno zalemiti tri žice na test-točke, a povratna sprega zvuka riješena je slanjem zvuka na server gdje ga obrađuje WebRTC AEC3. Osam razgovora u 16-minutnom snimku koštalo je oko 10 rubalja, odnosno oko 0,11 eura prema procjeni, a kod je objavljen pod MIT licencom.">
+<meta property="og:image" content="https://zg2000fs.github.io/techpuls/assets/img/85801.jpg">
+<meta property="og:url" content="https://zg2000fs.github.io/techpuls/c/85801/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://zg2000fs.github.io/techpuls/c/85801/">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../assets/logo_mark.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#13233a">
+
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-17T15:06:34+00:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Xiaomi Mi Smart Speaker je dobio Gemini Live uz tri žice i root pristup", "description": "Inženjer Pavel Danilin je na stari Xiaomi Mi Smart Speaker s Marusjom instalirao Gemini Live koristeći root pristup i vlastiti software. Za root i SSH bilo je dovoljno zalemiti tri žice na test-točke, a povratna sprega zvuka riješena je slanjem zvuka na server gdje ga obrađuje WebRTC AEC3. Osam razgovora u 16-minutnom snimku koštalo je oko 10 rubalja, odnosno oko 0,11 eura prema procjeni, a kod je objavljen pod MIT licencom.", "datePublished": "2026-12-17T15:06:34+00:00", "dateModified": "2026-12-17T15:06:34+00:00", "mainEntityOfPage": "https://zg2000fs.github.io/techpuls/c/85801/", "inLanguage": "hr", "author": {"@type": "Organization", "name": "TechPuls", "url": "https://zg2000fs.github.io/techpuls/"}, "publisher": {"@type": "Organization", "name": "TechPuls", "logo": {"@type": "ImageObject", "url": "https://zg2000fs.github.io/techpuls/assets/apple-touch-icon.png"}}, "image": ["https://zg2000fs.github.io/techpuls/assets/img/85801.jpg"]}</script>
+
+</head>
+<body>
+<main>
+<header class="top">
+  <a href="../../" class="logo"><img src="../../assets/logo_dark.svg" alt="TechPuls" class="only-light"><img src="../../assets/logo_light.svg" alt="TechPuls" class="only-dark"></a>
+  <a class="yt cc" href="../../claude-code/">Claude Code</a> <a class="yt" href="../../en/" hreflang="en" lang="en">English</a> <a class="yt" href="https://www.youtube.com/@techpulshr" rel="noopener">▶ YouTube</a>
+</header>
+
+<article class="post" data-view-id="85801">
+  <p class="meta"><a href="../../">← Svi članci</a> · 17. prosinca 2026. · Habr vijesti</p>
+  <h1>Xiaomi Mi Smart Speaker je dobio Gemini Live uz tri žice i root pristup</h1>
+  <figure class="hero-wrap"><img class="hero" src="../../assets/img/85801.jpg" alt="" width="1200" height="675"></figure>
+  <p class="lead">Inženjer Pavel Danilin je na stari Xiaomi Mi Smart Speaker s Marusjom instalirao Gemini Live koristeći root pristup i vlastiti software. Za root i SSH bilo je dovoljno zalemiti tri žice na test-točke, a povratna sprega zvuka riješena je slanjem zvuka na server gdje ga obrađuje WebRTC AEC3. Osam razgovora u 16-minutnom snimku koštalo je oko 10 rubalja, odnosno oko 0,11 eura prema procjeni, a kod je objavljen pod MIT licencom.</p>
+  
+  <div class="body"><p>Xiaomi Mi Smart Speaker (model L09G / AS09A) koji je godinama stajao u kuhinji s ugrađenom Marusjom dobio je novi život. Danilin je zamijenio tvorničkog glasovnog asistenta Gemini Liveom, koristeći root pristup i vlastiti software. Cilj je bio omogućiti prekidanje u pola riječi, pretraživanje svježih informacija, puštanje glazbe i postavljanje tajmera, uz uvjet da u stanju mirovanja zvučnik ne troši ništa na cloud.</p>
+<h2>Hardverski zahvat</h2>
+<p>Unutra je četverojezgreni Amlogic AXG A113X (aarch64) s 482,8 MiB RAM-a i /data particijom od 63,1 MiB. Za root i SSH nije bilo potrebno dirati UART. Dovoljno je bilo otvoriti kućište i na test-točke TP39, TP40 i TP88 zalemiti tri žice običnog USB kabela (D+, D- i GND), uz obavezno izoliranje +5 V. Preko bootloadera je napravljen potpuni backup NAND-a (272 MiB), a OTA ažuriranja su blokirana kako tvornički firmware ne bi pregazio pristup.</p>
+<p>Prvi problem pojavio se odmah: zaustavljanje tvorničkog glasovnog demona aktiviralo je hardverski watchdog meson_wdt koji je resetirao ploču nakon 10 sekundi. Rješenje je bilo eksplicitno upisivanje znaka V u /dev/watchdog odmah nakon zaustavljanja procesa.</p>
+<h2>Zvuk i LED prsten</h2>
+<p>LED prsten s 24 RGB svjetla (72 kanala) kontrolira se izravno preko /dev/aw20072 i ioctl poziva, s ukupno šest animacija. Tipke i prekidač mikrofona dolaze preko /dev/input/event0, a fizičko isključivanje mikrofona pali crveno svjetlo.</p>
+<p>Najveći izazov bio je povratna sprega: zvučnik je čuo sam sebe i prekidao vlastiti odgovor. Tvornički speex_aec u PulseAudiju dao je samo oko -5 dB potiskivanja u double-talk scenariju. Rješenje je bilo slanje trokanalnog mics_loopback streama (dva mikrofona plus referenca zvuka) na server gdje ga obrađuje WebRTC AEC3. Rezultat je ERLE između 33,86 i 48 dB, odnosno oko 40 dB potiskivanja eha, što omogućuje pravi full-duplex.</p>
+<h2>Arhitektura i troškovi</h2>
+<p>Na zvučniku radi statični Go binarnik od 5,96 MB (linux/arm64, CGO_ENABLED=0) koji drži WebSocket, streama zvuk, pušta odgovore s duckingom i upravlja prstenom. Python servis na PC-ju prima zvuk, provodi AEC3, lokalno prepoznaje frazu &quot;Ok Google&quot; putem Voska i upravlja Yandex Musicom te Gemini Liveom preko google-genai biblioteke. U stanju mirovanja u cloud ne odlazi ni bajt.</p>
+<p>Medijana vremena do prvog audio framea odgovora iznosi 625 ms, a najbolji odziv pri prekidanju 125 ms. Osam živih razgovora u 16-minutnom snimku koštalo je oko 10 rubalja (oko 0,11 dolara) prema logovima tokena, uz napomenu da je to procjena, a ne izvadak iz računa. Najskuplji je bio tajmer od 15 sekundi (2,34 rublja) jer je Live sesija ostala otvorena cijelo vrijeme čekanja.</p>
+<p>Kod prve verzije objavljen je na GitHubu pod MIT licencom, a u planu je potpuno ukloniti PC iz sheme i sve potrebne komponente, uključujući AEC3 i detektor ključne riječi, smjestiti unutar zvučnika.</p>
+</div>
+  
+  <aside class="links">
+    <h2>Poveznice</h2>
+    <ul><li><a href="https://github.com/Pavel-Danilin/takt-speaker" target="_blank" rel="noopener nofollow">Izvorni kod projekta na GitHubu</a></li><li><a href="https://habr.com/ru/articles/1121540/" target="_blank" rel="noopener nofollow">Službena objava i rasprava na Habru</a></li></ul>
+  </aside>
+  
+  
+  <p class="source">Izvor: <a href="https://habr.com/ru/articles/1121540/" rel="noopener nofollow">Habr vijesti</a></p>
+  <div class="votes" data-id="85801">
+  <span class="votes-q">Je li vam se svidio članak?</span>
+  <button type="button" class="vote" data-kind="like" aria-label="Sviđa mi se">👍 <span>0</span></button>
+  <button type="button" class="vote" data-kind="dislike" aria-label="Ne sviđa mi se">👎 <span>0</span></button>
+  <span class="views" title="Broj čitanja">👁 0</span>
+</div>
+  
+  <section class="related">
+    <h2>Povezani članci</h2>
+    <ul>
+      <li><a href="../../c/33318/"><span>Knight Capital je za 45 minuta izgubio oko 460 milijuna dolara zbog koda koji devet godina nitko nije pokrenuo<small>18. studenoga 2026.</small></span></a></li>
+      <li><a href="../../c/25595/"><span>Kina: GPS tracker ispod auta da bi &#34;slučajno&#34; naletio na simpatiju, dobio je uvjetnu kaznu<small>12. studenoga 2026.</small></span></a></li>
+      <li><a href="../../c/75087/"><img src="../../assets/img/75087.jpg" alt="" loading="lazy" width="120" height="68"><span>Xiaomi AI Glasses Pro donose 4K snimanje, 16 sati rada i cijenu od oko 320 eura<small>11. prosinca 2026.</small></span></a></li>
+    </ul>
+  </section>
+  
+</article>
+
+<footer>
+  <a href="../../en/" hreflang="en" lang="en">English edition</a> · <a href="../../claude-code/">Claude Code za početnike</a> · <a href="../../alati/">Alati o kojima pišemo</a> · <a href="../../privacy.html">Pravila privatnosti</a> · <a href="../../terms.html">Uvjeti korištenja</a> · © 2026 TechPuls
+</footer>
+</main>
+<script>
+// Reakcije se broje anonimno (bez kolačića i osobnih podataka). Javni brojač se može samo povećati, zato se
+// povučeni glas broji na zasebnom brojaču "-undo", a prikazuje se razlika. Tvoj glas pamti samo ovaj preglednik.
+(() => {
+  const BASE = "https://abacus.jasoncameron.dev", NS = "techpuls-zg2000fs";
+  const hit = (id, k) => fetch(`${BASE}/hit/${NS}/a${id}-${k}`).then(r => r.json()).then(d => d.value || 0);
+  const get = (id, k) => fetch(`${BASE}/get/${NS}/a${id}-${k}`).then(r => r.ok ? r.json() : { value: 0 })
+                          .then(d => d.value || 0).catch(() => null);
+  const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } },
+                  set: (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} } };
+  const live = !!document.querySelector('[data-view-id]');  // na stranici članka brojke se čitaju uživo
+
+  for (const box of document.querySelectorAll('.votes')) {
+    const id = box.dataset.id, key = 'tp-vote-' + id;
+    const num = kind => box.querySelector(`.vote[data-kind="${kind}"] span`);
+    const add = (kind, d) => { const n = num(kind); n.textContent = Math.max(0, (+n.textContent || 0) + d); };
+    const mark = () => {
+      const mine = store.get(key);
+      box.querySelectorAll('.vote').forEach(b => b.classList.toggle('on', b.dataset.kind === mine));
+      box.classList.toggle('done', !!mine);
+    };
+    mark();
+    if (live) {
+      for (const kind of ['like', 'dislike']) {
+        Promise.all([get(id, kind), get(id, kind + '-undo')]).then(([h, u]) => {
+          if (h === null || u === null) return;
+          let v = Math.max(0, h - u);
+          if (store.get(key) === kind && v === 0) v = 1;  // tvoj glas je tu, i ako brojač još kasni
+          num(kind).textContent = v;
+        });
+      }
+    } else if (store.get(key) && (+num(store.get(key)).textContent || 0) === 0) {
+      num(store.get(key)).textContent = 1;  // naslovna: brojke su s zadnje objave, tvoj glas se vidi odmah
+    }
+    box.addEventListener('click', ev => {
+      const btn = ev.target.closest('.vote');
+      if (!btn) return;
+      ev.preventDefault();
+      const kind = btn.dataset.kind, mine = store.get(key);
+      if (mine === kind) {            // isti gumb opet: povuci glas
+        store.set(key, null); add(kind, -1); hit(id, kind + '-undo').catch(() => {});
+      } else {
+        if (mine) { add(mine, -1); hit(id, mine + '-undo').catch(() => {}); }  // prebaci s drugog
+        store.set(key, kind); add(kind, 1); hit(id, kind).catch(() => {});
+      }
+      mark();
+    });
+  }
+  const view = document.querySelector('[data-view-id]');
+  if (view) {
+    const id = view.dataset.viewId, seen = 'tp-seen-' + id;
+    let first = true;
+    try { first = !sessionStorage.getItem(seen); sessionStorage.setItem(seen, '1'); } catch (e) {}
+    (first ? hit(id, 'view') : get(id, 'view')).then(v => {
+      const el = document.querySelector('.votes .views'); if (el && v > 0) el.textContent = '👁 ' + v;
+    }).catch(() => {});
+  }
+})();
+</script>
+<script>
+// Klik na partnersku poveznicu broji se anonimno na istom brojaču kao čitanja (bez kolačića i osobnih podataka):
+// samo "povećaj brojač za ovog partnera". Urednik 23.11.2026.
+document.addEventListener('click', ev => {
+  const a = ev.target.closest('a[rel~="sponsored"]');
+  if (!a) return;
+  let host = '';
+  try { host = new URL(a.href).hostname.replace(/^www\./, '').replace(/[^a-z0-9]+/g, '-'); } catch (e) { return; }
+  try { fetch('https://abacus.jasoncameron.dev/hit/techpuls-zg2000fs/aff-' + host, { keepalive: true, mode: 'no-cors' }); } catch (e) {}
+});
+</script>
+</body>
+</html>
