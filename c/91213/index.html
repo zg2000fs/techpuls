@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="F6XkzdNPhxd0bDnRZScfaQSCeMe0_pVclkc7NNvMqE0" />
+<meta name="msvalidate.01" content="66B7EFF1C05D55152E013DCE4F69D117" />
+<title>Raspberry Pi Pico za 5 dolara udvostručio je CUDA jezgre na Nvidijinom A30X – TechPuls</title>
+<meta name="description" content="Inženjer Greg Sky uz pomoć Raspberry Pi Pico od 5 dolara aktivirao je na Nvidijinom A30X dodatne CUDA jezgre i NVDEC dekoder, čime je po broju jezgri nadmašio A100. Performanse u FP32 porasle su oko 57 posto u odnosu na službenu specifikaciju, no limit od 230 W i dalje koči potpuni potencijal.">
+<meta property="og:site_name" content="TechPuls">
+<meta property="og:title" content="Raspberry Pi Pico za 5 dolara udvostručio je CUDA jezgre na Nvidijinom A30X – TechPuls">
+<meta property="og:description" content="Inženjer Greg Sky uz pomoć Raspberry Pi Pico od 5 dolara aktivirao je na Nvidijinom A30X dodatne CUDA jezgre i NVDEC dekoder, čime je po broju jezgri nadmašio A100. Performanse u FP32 porasle su oko 57 posto u odnosu na službenu specifikaciju, no limit od 230 W i dalje koči potpuni potencijal.">
+<meta property="og:image" content="https://zg2000fs.github.io/techpuls/assets/img/91213.jpg">
+<meta property="og:url" content="https://zg2000fs.github.io/techpuls/c/91213/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://zg2000fs.github.io/techpuls/c/91213/">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../assets/logo_mark.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<meta name="theme-color" content="#13233a">
+
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-22T12:11:00+00:00">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Raspberry Pi Pico za 5 dolara udvostručio je CUDA jezgre na Nvidijinom A30X", "description": "Inženjer Greg Sky uz pomoć Raspberry Pi Pico od 5 dolara aktivirao je na Nvidijinom A30X dodatne CUDA jezgre i NVDEC dekoder, čime je po broju jezgri nadmašio A100. Performanse u FP32 porasle su oko 57 posto u odnosu na službenu specifikaciju, no limit od 230 W i dalje koči potpuni potencijal.", "datePublished": "2026-12-22T12:11:00+00:00", "dateModified": "2026-12-22T12:11:00+00:00", "mainEntityOfPage": "https://zg2000fs.github.io/techpuls/c/91213/", "inLanguage": "hr", "author": {"@type": "Organization", "name": "TechPuls", "url": "https://zg2000fs.github.io/techpuls/"}, "publisher": {"@type": "Organization", "name": "TechPuls", "logo": {"@type": "ImageObject", "url": "https://zg2000fs.github.io/techpuls/assets/apple-touch-icon.png"}}, "image": ["https://zg2000fs.github.io/techpuls/assets/img/91213.jpg"]}</script>
+
+</head>
+<body>
+<main>
+<header class="top">
+  <a href="../../" class="logo"><img src="../../assets/logo_dark.svg" alt="TechPuls" class="only-light"><img src="../../assets/logo_light.svg" alt="TechPuls" class="only-dark"></a>
+  <a class="yt cc" href="../../claude-code/">Claude Code</a> <a class="yt" href="../../en/" hreflang="en" lang="en">English</a> <a class="yt" href="https://www.youtube.com/@techpulshr" rel="noopener">▶ YouTube</a>
+</header>
+
+<article class="post" data-view-id="91213">
+  <p class="meta"><a href="../../">← Svi članci</a> · 22. prosinca 2026. · CNews</p>
+  <h1>Raspberry Pi Pico za 5 dolara udvostručio je CUDA jezgre na Nvidijinom A30X</h1>
+  <figure class="hero-wrap"><img class="hero" src="../../assets/img/91213.jpg" alt="" width="1200" height="675"><figcaption>Foto: cnews.ru</figcaption></figure>
+  <p class="lead">Inženjer Greg Sky uz pomoć Raspberry Pi Pico od 5 dolara aktivirao je na Nvidijinom A30X dodatne CUDA jezgre i NVDEC dekoder, čime je po broju jezgri nadmašio A100. Performanse u FP32 porasle su oko 57 posto u odnosu na službenu specifikaciju, no limit od 230 W i dalje koči potpuni potencijal.</p>
+  
+  <div class="body"><p>Inženjer elektronike Greg Sky uspio je uz pomoć jednopločnog računala Raspberry Pi Pico, koje u maloprodaji stoji oko 5 dolara, od Nvidijinog AI akceleratora srednje klase A30X napraviti uređaj koji po broju CUDA jezgri nadmašuje i znatno skuplji flagship A100. Vijest je objavio portal WCCFTech, a prenosi CNews.</p>
+<p>Sky je na A30X aktivirao približno 50 dodatnih stream multiprocesora (SM) i tako udvostručio broj CUDA jezgri na 7168. To je više nego što ih ima A100, koji prema službenim specifikacijama raspolaže sa 108 SM-ova i 6912 CUDA jezgri. Uz to je omogućio i peti hardverski dekoder NVDEC, uz četiri koja su bila dostupna po defaultu.</p>
+<h2>Isti čip, drugačija cijena</h2>
+<p>Triku je pomogla činjenica da su A30X i A100 izgrađeni na istom grafičkom procesoru GA100. Nvidia je u A30X dio blokova namjerno zaključala kako bi napravila jeftiniji proizvod, a Sky je tu blokadu uspio ukloniti. Pico je kaptonskom trakom i kartonskom podlogom pričvrstio na ploču akceleratora te ga zalemio na određene vodove. Detalje modifikacije nije želio otkriti.</p>
+<p>Rezultati testiranja pokazuju 16,2 TFLOP-a u FP32, 11,8 TFLOP-a u FP64 GEMM te 65,6 TFLOP-a na tensor jezgrama u TF32 i 147,6 TFLOP-a u FP16. FP32 performansa time je oko 57 posto viša od službene specifikacije od 10,3 TFLOP-a.</p>
+<p>Ipak, cilj da se ukupne performanse udvostruče nije ostvaren. Tvorničko ograničenje potrošnje od 230 W i dalje koči akcelerator, a potpuno aktiviran GA100 ima 128 SM-ova i 8192 CUDA jezgre, što ostavlja prostora za daljnje eksperimente.</p>
+<p>Sky nije jedini koji se bavi ovakvim zahvatima. U studenom 2026. inženjerka pod pseudonimom Kate uspješno je primijenila tehniku ubacivanja grešaka napona kako bi na Nvidijinom CMP 170HX otključala do 80 GB HBM2e memorije i dodatne SM-ove. Stručnjaci WCCFTech procjenjuju da je i u slučaju A30X riječ o sličnoj tehnologiji.</p>
+<p>Treba imati na umu da ovakve manipulacije ne mogu otključati sve teoretski dostupne resurse. Na jeftinije akceleratore često idu čipovi koji nisu prošli sve faze provjere, pa neki blokovi u njima ne rade ni bez nametnutih blokada.</p>
+</div>
+  
+  <aside class="links">
+    <h2>Poveznice</h2>
+    <ul><li><a href="https://www.cnews.ru/news/top/2026-12-22_nvidia_poverzhenadorogushchie" target="_blank" rel="noopener nofollow">Izvorna vijest s raspravom i komentarima</a></li></ul>
+  </aside>
+  
+  
+  <p class="source">Izvor: <a href="https://www.cnews.ru/news/top/2026-12-22_nvidia_poverzhenadorogushchie" rel="noopener nofollow">CNews</a></p>
+  <div class="votes" data-id="91213">
+  <span class="votes-q">Je li vam se svidio članak?</span>
+  <button type="button" class="vote" data-kind="like" aria-label="Sviđa mi se">👍 <span>0</span></button>
+  <button type="button" class="vote" data-kind="dislike" aria-label="Ne sviđa mi se">👎 <span>0</span></button>
+  <span class="views" title="Broj čitanja">👁 0</span>
+</div>
+  
+  <section class="related">
+    <h2>Povezani članci</h2>
+    <ul>
+      <li><a href="../../c/15418/"><span>Ukraden sat od 290.000 dolara vraćen trgovini u Tokiju uz ručno napisanu ispriku<small>3. studenoga 2026.</small></span></a></li>
+      <li><a href="../../c/89574/"><img src="../../assets/img/89574.jpg" alt="" loading="lazy" width="120" height="68"><span>Avito je pokrenuo virtualnu probu odjeće za pse i mačke: AI oblači ljubimce u 3 do 5 sekundi<small>21. prosinca 2026.</small></span></a></li>
+      <li><a href="../../c/89561/"><img src="../../assets/img/89561.jpg" alt="" loading="lazy" width="120" height="68"><span>AI agenti izgubili trećinu novca na burzi: Opcije stvorile 87 posto gubitaka<small>21. prosinca 2026.</small></span></a></li>
+    </ul>
+  </section>
+  
+</article>
+
+<footer>
+  <a href="../../en/" hreflang="en" lang="en">English edition</a> · <a href="../../claude-code/">Claude Code za početnike</a> · <a href="../../alati/">Alati o kojima pišemo</a> · <a href="../../privacy.html">Pravila privatnosti</a> · <a href="../../terms.html">Uvjeti korištenja</a> · © 2026 TechPuls
+</footer>
+</main>
+<script>
+// Reakcije se broje anonimno (bez kolačića i osobnih podataka). Javni brojač se može samo povećati, zato se
+// povučeni glas broji na zasebnom brojaču "-undo", a prikazuje se razlika. Tvoj glas pamti samo ovaj preglednik.
+(() => {
+  const BASE = "https://abacus.jasoncameron.dev", NS = "techpuls-zg2000fs";
+  const hit = (id, k) => fetch(`${BASE}/hit/${NS}/a${id}-${k}`).then(r => r.json()).then(d => d.value || 0);
+  const get = (id, k) => fetch(`${BASE}/get/${NS}/a${id}-${k}`).then(r => r.ok ? r.json() : { value: 0 })
+                          .then(d => d.value || 0).catch(() => null);
+  const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } },
+                  set: (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} } };
+  const live = !!document.querySelector('[data-view-id]');  // na stranici članka brojke se čitaju uživo
+
+  for (const box of document.querySelectorAll('.votes')) {
+    const id = box.dataset.id, key = 'tp-vote-' + id;
+    const num = kind => box.querySelector(`.vote[data-kind="${kind}"] span`);
+    const add = (kind, d) => { const n = num(kind); n.textContent = Math.max(0, (+n.textContent || 0) + d); };
+    const mark = () => {
+      const mine = store.get(key);
+      box.querySelectorAll('.vote').forEach(b => b.classList.toggle('on', b.dataset.kind === mine));
+      box.classList.toggle('done', !!mine);
+    };
+    mark();
+    if (live) {
+      for (const kind of ['like', 'dislike']) {
+        Promise.all([get(id, kind), get(id, kind + '-undo')]).then(([h, u]) => {
+          if (h === null || u === null) return;
+          let v = Math.max(0, h - u);
+          if (store.get(key) === kind && v === 0) v = 1;  // tvoj glas je tu, i ako brojač još kasni
+          num(kind).textContent = v;
+        });
+      }
+    } else if (store.get(key) && (+num(store.get(key)).textContent || 0) === 0) {
+      num(store.get(key)).textContent = 1;  // naslovna: brojke su s zadnje objave, tvoj glas se vidi odmah
+    }
+    box.addEventListener('click', ev => {
+      const btn = ev.target.closest('.vote');
+      if (!btn) return;
+      ev.preventDefault();
+      const kind = btn.dataset.kind, mine = store.get(key);
+      if (mine === kind) {            // isti gumb opet: povuci glas
+        store.set(key, null); add(kind, -1); hit(id, kind + '-undo').catch(() => {});
+      } else {
+        if (mine) { add(mine, -1); hit(id, mine + '-undo').catch(() => {}); }  // prebaci s drugog
+        store.set(key, kind); add(kind, 1); hit(id, kind).catch(() => {});
+      }
+      mark();
+    });
+  }
+  const view = document.querySelector('[data-view-id]');
+  if (view) {
+    const id = view.dataset.viewId, seen = 'tp-seen-' + id;
+    let first = true;
+    try { first = !sessionStorage.getItem(seen); sessionStorage.setItem(seen, '1'); } catch (e) {}
+    (first ? hit(id, 'view') : get(id, 'view')).then(v => {
+      const el = document.querySelector('.votes .views'); if (el && v > 0) el.textContent = '👁 ' + v;
+    }).catch(() => {});
+  }
+})();
+</script>
+<script>
+// Klik na partnersku poveznicu broji se anonimno na istom brojaču kao čitanja (bez kolačića i osobnih podataka):
+// samo "povećaj brojač za ovog partnera". Urednik 23.11.2026.
+document.addEventListener('click', ev => {
+  const a = ev.target.closest('a[rel~="sponsored"]');
+  if (!a) return;
+  let host = '';
+  try { host = new URL(a.href).hostname.replace(/^www\./, '').replace(/[^a-z0-9]+/g, '-'); } catch (e) { return; }
+  try { fetch('https://abacus.jasoncameron.dev/hit/techpuls-zg2000fs/aff-' + host, { keepalive: true, mode: 'no-cors' }); } catch (e) {}
+});
+</script>
+</body>
+</html>
